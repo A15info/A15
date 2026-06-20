@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom background glow effects and layout aesthetics */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 0.15; transform: scale(0.85); }
+}
+
+.logo-dot-pulse {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes scroll-line {
+  0%, 100% { opacity: 0.3; height: 16px; }
+  50% { opacity: 0.7; height: 24px; }
+}
+
+.scroll-line-animation {
+  animation: scroll-line 2.5s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.cursor-blink {
+  animation: blink 1s step-end infinite;
+}
+
+/* Custom utility for glassmorphic elements */
+.glass-panel {
+  background: rgba(10, 10, 10, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glow-overlay-green {
+  background: radial-gradient(circle, rgba(74, 222, 128, 0.07) 0%, transparent 70%);
+}
+
+.glow-overlay-blue {
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.07) 0%, transparent 70%);
+}
+
+.glow-overlay-yellow {
+  background: radial-gradient(circle, rgba(234, 179, 8, 0.07) 0%, transparent 70%);
+}
+
+/* Custom horizontal scrolling speed dials */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Bold Typography Theme Styles */
+.text-stroke-sm {
+  -webkit-text-stroke: 1px currentColor;
+}
+
+.text-stroke-md {
+  -webkit-text-stroke: 2px currentColor;
+}
+
+.text-stroke-lg {
+  -webkit-text-stroke: 3px currentColor;
+}
+
+.letter-spacing-extra {
+  letter-spacing: 0.35em;
+}
+
